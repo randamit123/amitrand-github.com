@@ -171,6 +171,61 @@ a:hover, a:focus {
   font-weight: 700;
 }
 
+/* Only show the 4 most recent news items on the homepage */
+.news ul li:nth-of-type(n+5) {
+  display: none;
+}
+
+.news-more {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* --- Standalone news page --- */
+.news-page {
+  max-width: 720px;
+}
+
+.news-page .news-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.news-page h1 {
+  font-family: 'Crimson Pro', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin-bottom: 1.25rem;
+}
+
+.news-page .news-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.news-page .news-list li {
+  font-size: 15px;
+  color: #4a5568;
+  line-height: 1.55;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.news-page .news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-page .news-list li strong {
+  color: #2d3748;
+  font-weight: 700;
+  margin-right: 0.35rem;
+}
+
 /* --- Teaching (sidebar) --- */
 .teaching {
   margin-top: 1.75rem;
