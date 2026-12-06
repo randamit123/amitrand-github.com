@@ -9,7 +9,8 @@
       "rating": 4.7,
       "body": "[Review In Progress]\nThis book was truly a breathe of fresh air. Min Jee Lee has put together a beautiful story exploring the history of Korean culture and Japanese feudalism in the mid-20th century. We follow a Korean family as they fight for survival and to find a home across four generations. \n\nThroughout the entire novel, at no point did I find myself wanting to put the book down. At it's core, it truly explores the immigrant experience. We see Sunja, a first-generation immigrant, make immense sacrifices for her children at her personal martyrdom. \n\nI personally found enjoyment in the dynamic nature of the book, from the early and intimate beginnings in rural Korea to the ever expanding family and scope of characters introduced as we reach the end. Moreso, I think it is immensely difficult to do Historical Fiction right, as it requires the correct balance between integrity to a pre-defined era and the creativity to \n\nTo say anything but that this book is a master piece, is doing it a major disservice. ",
       "genres": [
-        "Historical Fiction"
+        "Historical Fiction",
+        "Family Saga"
       ],
       "status": "finished",
       "started": ""
@@ -21,7 +22,8 @@
       "finished": "2026-10-20",
       "rating": 3.8,
       "genres": [
-        "Romantic Comedy"
+        "Romantic Comedy",
+        "Romance"
       ],
       "body": "[Review In Progress]",
       "status": "finished",
@@ -34,7 +36,8 @@
       "finished": "2026-10-01",
       "rating": 4.6,
       "genres": [
-        "Dark Academia"
+        "Dark Academia",
+        "Fiction"
       ],
       "body": "[Review In Progress]",
       "status": "finished",
@@ -79,6 +82,33 @@
         "Fiction"
       ],
       "body": "[Review In Progress]"
+    },
+    {
+      "id": "one-day",
+      "title": "One Day",
+      "author": "David Nicholls",
+      "status": "reading",
+      "started": "2026-11-20",
+      "finished": "",
+      "rating": null,
+      "genres": [
+        "Romance"
+      ],
+      "body": ""
+    },
+    {
+      "id": "katabasis",
+      "title": "Katabasis",
+      "author": "R.F. Kuang",
+      "status": "finished",
+      "started": "2026-09-11",
+      "finished": "2026-09-19",
+      "rating": 2.5,
+      "genres": [
+        "Dark Academia",
+        "Fantasy"
+      ],
+      "body": ""
     }
   ]
 }
