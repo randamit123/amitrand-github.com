@@ -304,6 +304,16 @@ a:hover, a:focus {
   content: "−";
 }
 
+/* Books still being read have no review yet: no +, not clickable */
+.book-review.is-reading summary {
+  cursor: default;
+  pointer-events: none;
+}
+
+.book-review.is-reading summary::after {
+  content: none;
+}
+
 .book-review summary:hover::after,
 .book-review summary:hover .book-title {
   color: #2b6cb0;
@@ -423,6 +433,10 @@ a:hover, a:focus {
   color: #6b93c4;
 }
 
+.book-score .book-reading {
+  font-size: 14px;
+}
+
 .book-body p {
   font-size: 16px;
   line-height: 1.7;
@@ -507,6 +521,15 @@ h2 {
 .bio strong {
   color: #2d3748;
   font-weight: 700;
+}
+
+/* "Read more" toggle for the Bio: only shown on small screens */
+.bio .bio-more {
+  margin-bottom: 0;
+}
+
+.bio-toggle-label {
+  display: none;
 }
 
 /* ============================
@@ -678,24 +701,69 @@ footer {
 
   .intro {
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     gap: 2rem;
   }
 
-  .sidebar {
-    position: static;
-    width: 100%;
-    max-width: 320px;
+  /* Phone order: profile card, Bio, Publications, then News and Teaching */
+  .sidebar,
+  .main-content {
+    display: contents;
+  }
+
+  .profile { order: 1; }
+  .bio { order: 2; }
+  .publications { order: 3; margin-top: 0; }
+  .news, .profile + .news { order: 4; margin-top: 0; }
+  .teaching { order: 5; margin-top: 0; }
+  footer { order: 6; }
+
+  .profile {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #ececec;
   }
 
   .sidebar-photo img {
-    max-width: 220px;
-    margin: 0 auto 1.25rem;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
     display: block;
   }
 
   .bio p {
     text-align: left;
+  }
+
+  /* Show only the first Bio paragraph until "Read more" is tapped */
+  .bio .bio-more {
+    display: none;
+  }
+
+  .bio-toggle:checked ~ .bio-more {
+    display: block;
+  }
+
+  .bio-toggle-label {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2b6cb0;
+    cursor: pointer;
+  }
+
+  .bio-toggle-label::after {
+    content: "Read more ↓";
+  }
+
+  .bio-toggle:checked ~ .bio-toggle-label {
+    margin-top: 1rem;
+  }
+
+  .bio-toggle:checked ~ .bio-toggle-label::after {
+    content: "Show less ↑";
   }
 
   .main-content h2 {
