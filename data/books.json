@@ -3,14 +3,82 @@
   "reviews": [
     {
       "id": "pachinko",
-      "title": "Pachinko [In-progress]",
+      "title": "Pachinko",
       "author": "Min Jee Lee",
       "finished": "2026-11-09",
       "rating": 4.7,
-      "body": "This book was truly a breathe of fresh air. Min Jee Lee has put together a beautiful story exploring the history of Korean culture and Japanese feudalism in the mid-20th century. We follow a Korean family as they fight for survival and to find a home across four generations. \n\nThroughout the entire novel, at no point did I find myself wanting to put the book down. At it's core, it truly explores the immigrant experience. We see Sunja, a first-generation immigrant, make immense sacrifices for her children at her personal martyrdom. \n\nI personally found enjoyment in the dynamic nature of the book, from the early and intimate beginnings in rural Korea to the ever expanding family and scope of characters introduced as we reach the end. Moreso, I think it is immensely difficult to do Historical Fiction right, as it requires the correct balance between integrity to a pre-defined era and the creativity to \n\nTo say anything but that this book is a master piece, is doing it a major disservice. ",
+      "body": "[Review In Progress]\nThis book was truly a breathe of fresh air. Min Jee Lee has put together a beautiful story exploring the history of Korean culture and Japanese feudalism in the mid-20th century. We follow a Korean family as they fight for survival and to find a home across four generations. \n\nThroughout the entire novel, at no point did I find myself wanting to put the book down. At it's core, it truly explores the immigrant experience. We see Sunja, a first-generation immigrant, make immense sacrifices for her children at her personal martyrdom. \n\nI personally found enjoyment in the dynamic nature of the book, from the early and intimate beginnings in rural Korea to the ever expanding family and scope of characters introduced as we reach the end. Moreso, I think it is immensely difficult to do Historical Fiction right, as it requires the correct balance between integrity to a pre-defined era and the creativity to \n\nTo say anything but that this book is a master piece, is doing it a major disservice. ",
       "genres": [
         "Historical Fiction"
-      ]
+      ],
+      "status": "finished",
+      "started": ""
+    },
+    {
+      "id": "good-material",
+      "title": "Good Material",
+      "author": "Dolly Alderton",
+      "finished": "2026-10-20",
+      "rating": 3.8,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "body": "In progress.",
+      "status": "finished",
+      "started": "2026-10-01"
+    },
+    {
+      "id": "the-secret-history",
+      "title": "The Secret History",
+      "author": "Donna Tartt",
+      "finished": "2026-10-01",
+      "rating": 4.6,
+      "genres": [
+        "Dark Academia"
+      ],
+      "body": "In progress.",
+      "status": "finished",
+      "started": "2026-09-22"
+    },
+    {
+      "id": "the-will-of-the-many",
+      "title": "The Will of the Many",
+      "author": "James Islington",
+      "finished": "2026-11-16",
+      "rating": 3.5,
+      "genres": [
+        "Fantasy"
+      ],
+      "body": "In progress.",
+      "status": "finished",
+      "started": "2026-11-13"
+    },
+    {
+      "id": "the-strength-of-a-few",
+      "title": "The Strength of a Few",
+      "author": "James Islington",
+      "status": "finished",
+      "started": "2026-11-16",
+      "finished": "2026-11-20",
+      "rating": 3.1,
+      "genres": [
+        "Fantasy"
+      ],
+      "body": "In progress."
+    },
+    {
+      "id": "sunrise-on-the-reaping",
+      "title": "Sunrise on the Reaping",
+      "author": "Suzanne Collins",
+      "status": "finished",
+      "started": "2026-11-20",
+      "finished": "2026-11-21",
+      "rating": 3.5,
+      "genres": [
+        "Dystopian",
+        "Fiction"
+      ],
+      "body": "In progress."
     }
   ]
 }

@@ -134,6 +134,24 @@ a:hover, a:focus {
   color: #a0aec0;
 }
 
+/* Sits inside the gap above News: link height + both margins = News' usual 1.75rem gap */
+.books-link {
+  display: block;
+  width: fit-content;
+  margin: calc((1.75rem - 12px * 1.45) / 2) auto 0;
+  line-height: 1.45;
+  font-size: 12px;
+  color: #6b93c4;
+}
+
+.books-link:hover {
+  color: #2b6cb0;
+}
+
+.profile + .news {
+  margin-top: calc((1.75rem - 12px * 1.45) / 2);
+}
+
 /* --- News (sidebar) --- */
 .news {
   margin-top: 1.75rem;
@@ -224,6 +242,165 @@ a:hover, a:focus {
   color: #2d3748;
   font-weight: 700;
   margin-right: 0.35rem;
+}
+
+/* --- Books page --- */
+.book-preface {
+  margin-bottom: 0.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #ececec;
+}
+
+.book-preface h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  padding: 0;
+}
+
+.book-preface p {
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.7;
+  color: #718096;
+  margin-bottom: 0.8rem;
+}
+
+.book-preface p:last-child {
+  margin-bottom: 0;
+}
+
+/* Each review is collapsed to title + rating; click to open */
+.book-review {
+  border-top: 1px solid #ececec;
+}
+
+.book-review:first-of-type {
+  border-top: none;
+}
+
+.book-review summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  padding: 1rem 1.75rem 1rem 0;
+}
+
+.book-review summary::-webkit-details-marker {
+  display: none;
+}
+
+.book-review summary::after {
+  content: "+";
+  position: absolute;
+  right: 0.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.25rem;
+  color: #a0aec0;
+  transition: color 0.2s ease;
+}
+
+.book-review[open] summary::after {
+  content: "−";
+}
+
+.book-review summary:hover::after,
+.book-review summary:hover .book-title {
+  color: #2b6cb0;
+}
+
+.book-review summary .book-meta {
+  margin-bottom: 0;
+}
+
+.book-genres {
+  margin-top: 0.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.book-genre {
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: #4a6f99;
+  background: #edf2f7;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+}
+
+.book-review .book-body {
+  padding-bottom: 1.5rem;
+}
+
+.book-title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a202c;
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.book-title cite {
+  font-style: italic;
+}
+
+.book-meta {
+  font-size: 14px;
+  color: #718096;
+  margin-bottom: 0.9rem;
+}
+
+.book-sep {
+  color: #cbd5e0;
+  margin: 0 0.2rem;
+}
+
+.book-rating {
+  color: #d69e2e;
+}
+
+/* Gray stars underneath, gold stars clipped to the rating on top */
+.book-stars {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.book-stars-empty {
+  color: #e2e8f0;
+}
+
+.book-stars-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  color: #d69e2e;
+}
+
+.book-rating-num {
+  font-size: 13px;
+  color: #a0aec0;
+}
+
+.book-reading {
+  font-style: italic;
+  color: #6b93c4;
+}
+
+.book-body p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a5568;
+  margin-bottom: 1rem;
+}
+
+.book-body p:last-child {
+  margin-bottom: 0;
 }
 
 /* --- Teaching (sidebar) --- */
