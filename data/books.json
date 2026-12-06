@@ -119,6 +119,21 @@
       "finished": "",
       "rating": null,
       "genres": [
+        "Coming-of-Age",
+        "Fiction"
+      ],
+      "body": ""
+    },
+    {
+      "id": "the-anthropologists",
+      "title": "The Anthropologists",
+      "author": "Ayşegül Savaş",
+      "status": "reading",
+      "started": "2026-09-05",
+      "finished": "",
+      "rating": null,
+      "genres": [
+        "Coming-of-Age",
         "Fiction"
       ],
       "body": ""
