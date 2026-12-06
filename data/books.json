@@ -25,7 +25,7 @@
         "Romantic Comedy",
         "Romance"
       ],
-      "body": "[Review In Progress]",
+      "body": "",
       "status": "finished",
       "started": "2026-10-01"
     },
@@ -39,7 +39,7 @@
         "Dark Academia",
         "Fiction"
       ],
-      "body": "[Review In Progress]",
+      "body": "",
       "status": "finished",
       "started": "2026-09-22"
     },
@@ -52,7 +52,7 @@
       "genres": [
         "Fantasy"
       ],
-      "body": "[Review In Progress]",
+      "body": "",
       "status": "finished",
       "started": "2026-11-13"
     },
@@ -67,7 +67,7 @@
       "genres": [
         "Fantasy"
       ],
-      "body": "[Review In Progress]"
+      "body": ""
     },
     {
       "id": "sunrise-on-the-reaping",
@@ -81,7 +81,7 @@
         "Dystopian",
         "Fiction"
       ],
-      "body": "[Review In Progress]"
+      "body": ""
     },
     {
       "id": "one-day",

@@ -448,6 +448,11 @@ a:hover, a:focus {
   margin-bottom: 0;
 }
 
+.book-body .book-pending {
+  font-style: italic;
+  color: #a0aec0;
+}
+
 /* --- Teaching (sidebar) --- */
 .teaching {
   margin-top: 1.75rem;
