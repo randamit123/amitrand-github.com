@@ -109,6 +109,19 @@
         "Fantasy"
       ],
       "body": ""
+    },
+    {
+      "id": "the-goldfinch",
+      "title": "The Goldfinch",
+      "author": "Donna Tartt",
+      "status": "reading",
+      "started": "2026-12-06",
+      "finished": "",
+      "rating": null,
+      "genres": [
+        "Fiction"
+      ],
+      "body": ""
     }
   ]
 }
